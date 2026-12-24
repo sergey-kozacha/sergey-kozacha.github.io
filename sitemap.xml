@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
-  <url><loc>https://sergey-kozacha.github.io/</loc></url>
-  <url><loc>https://sergey-kozacha.github.io/dialectics-finite-infinite.html</loc></url>
-  <url><loc>https://sergey-kozacha.github.io/percolation-5-2.html</loc></url>
-  <url><loc>https://sergey-kozacha.github.io/penrose-isotropy-4d.html</loc></url>
-  <url><loc>https://sergey-kozacha.github.io/tight-box-foundations.html</loc></url>
-  <url><loc>https://sergey-kozacha.github.io/crystallogenesis-imst.html</loc></url>
-  <url><loc>https://sergey-kozacha.github.io/planck-screen-nucleosynthesis.html</loc></url>
-  <url><loc>https://sergey-kozacha.github.io/pgd-macrosociology.html</loc></url>
-  <url><loc>https://sergey-kozacha.github.io/quantum-hacking-ai.html</loc></url>
-  <url><loc>https://sergey-kozacha.github.io/water-valence-angle.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://sergey-kozacha.github.io/</loc><priority>1.0</priority></url>
+  <url><loc>https://sergey-kozacha.github.io/dialectics-finite-infinite.html</loc><priority>0.8</priority></url>
+  <url><loc>https://sergey-kozacha.github.io/percolation-5-2.html</loc><priority>0.8</priority></url>
+  <url><loc>https://sergey-kozacha.github.io/penrose-isotropy-4d.html</loc><priority>0.8</priority></url>
+  <url><loc>https://sergey-kozacha.github.io/planck-screen-nucleosynthesis.html</loc><priority>0.8</priority></url>
+  <url><loc>https://sergey-kozacha.github.io/crystallogenesis-imst.html</loc><priority>0.8</priority></url>
+  <url><loc>https://sergey-kozacha.github.io/water-valence-angle.html</loc><priority>0.8</priority></url>
+  <url><loc>https://sergey-kozacha.github.io/tight-box-foundations.html</loc><priority>0.8</priority></url>
+  <url><loc>https://sergey-kozacha.github.io/pgd-macrosociology.html</loc><priority>0.8</priority></url>
+  <url><loc>https://sergey-kozacha.github.io/quantum-hacking-ai.html</loc><priority>0.8</priority></url>
 </urlset>
